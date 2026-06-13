@@ -1,0 +1,165 @@
+:root {
+  --bg: #FAF8F3;
+  --surface: #FFFFFF;
+  --border: #E4E0D6;
+  --text: #2C2C2A;
+  --text-muted: #888780;
+  --accent: #D85A30;
+  --accent-bg: #FAECE7;
+  --accent-text: #4A1B0C;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 420px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.02em;
+}
+
+.modes {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.modes button {
+  flex: 1;
+}
+
+button {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+button:hover {
+  background: #F4F1EA;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button.active {
+  background: var(--accent-bg);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.ring-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+#time-display {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+#mode-label {
+  font-size: 13px;
+  fill: var(--text-muted);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+#start-pause {
+  min-width: 130px;
+  font-weight: 500;
+}
+
+#reset {
+  width: 44px;
+}
+
+.sessions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #F4F1EA;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.sessions span:last-child {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.voice-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #F4F1EA;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.voice-toggle label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.voice-toggle input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.announcement {
+  text-align: center;
+  font-size: 13px;
+  color: var(--accent-text);
+  background: var(--accent-bg);
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin-bottom: 0.75rem;
+  min-height: 1.2em;
+}
